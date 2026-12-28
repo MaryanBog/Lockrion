@@ -1,0 +1,29 @@
+[
+  {
+    "key": "clean-300",
+    "project": "cleankit",
+    "date": "2026-12-25",
+    "title_en": "Preparing CleanKit 3.0",
+    "title_ru": "Подготовка CleanKit 3.0",
+    "body_en": "Build 14 is prepared for release. In the audio tools, you can separate a soundtrack from video and use it on its own.",
+    "body_ru": "Подготовили к выпуску сборку 14. В разделе работы со звуком можно отделить аудиодорожку от видео и использовать её отдельно."
+  },
+  {
+    "key": "core-102",
+    "project": "corekit",
+    "date": "2026-12-24",
+    "title_en": "CoreKit 1.0.2 for Android",
+    "title_ru": "CoreKit 1.0.2 для Android",
+    "body_en": "This build focuses on optimizing the Android release. Try pinning a checklist in Notepad to keep it near the top.",
+    "body_ru": "В этой версии оптимизировали сборку для Android. Совет: закрепи список дел в блокноте, чтобы он оставался вверху."
+  },
+  {
+    "key": "hull-106",
+    "project": "hullhaven",
+    "date": "2026-12-23",
+    "title_en": "Explore Glasswater Valley",
+    "title_ru": "Исследуй долину Glasswater",
+    "body_en": "Public beta 1.0.6 includes one playable map. Start with training battles to try squad combinations before entering the sector.",
+    "body_ru": "В публичной бете 1.0.6 доступна одна карта. Начни с тренировочного боя, чтобы проверить разные составы отряда перед выходом в сектор."
+  }
+]
