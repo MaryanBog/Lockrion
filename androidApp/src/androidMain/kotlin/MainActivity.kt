@@ -299,18 +299,20 @@ private fun Studio() {
                         Body(t("Founder  ·  Maryan Bogdanov","Основатель  ·  Maryan Bogdanov"))
                     }
                     Block {
-                        Title(t("Company updates","Новости компании"))
-                        Body(t("Follow Flexion Labs Inc. on Wefunder to get email updates about Hullhaven and our Android apps. Following is free and involves no investment commitment.",
-                            "Подпишитесь на Flexion Labs Inc. на Wefunder, чтобы получать новости Hullhaven и наших приложений по электронной почте. Подписка бесплатна и не обязывает инвестировать."))
+                        Title(t("Wefunder reservations","Заявки на Wefunder"))
+                        Body(t("On Wefunder, you can indicate how much you might invest in Flexion Labs Inc., starting at \$100. A reservation creates no obligation or commitment of any kind.",
+                            "На Wefunder можно указать, какую сумму вы готовы вложить в Flexion Labs Inc. Минимальная сумма заявки — 100 долларов США. Заявка ни к чему не обязывает."))
+                        Body(t("We are not asking for money or anything else of value and will not accept it if sent. We can accept offers to buy securities or receive any payment only after we file Form C with the SEC and only through Wefunder.",
+                            "Мы не запрашиваем деньги или другие ценности и не примем их, если вы их отправите. Принимать предложения о покупке ценных бумаг и оплату мы сможем только после подачи формы C в SEC и только через Wefunder."))
                         Button(onClick={open("https://wefunder.com/lockrion")},
                             modifier=Modifier.fillMaxWidth().heightIn(min=52.dp),shape=Frame) {
-                            Text(t("Follow on Wefunder ↗","Подписаться на Wefunder ↗"),fontWeight=FontWeight.Bold)
+                            Text(t("View on Wefunder ↗","Открыть Wefunder ↗"),fontWeight=FontWeight.Bold)
                         }
                     }
                     Block {
                         Title(t("Share purchases","Покупка акций"))
-                        Body(t("Shares are currently unavailable through Lockrion. The app does not accept investment orders or payments.",
-                            "Купить акции через Lockrion пока нельзя. Приложение не принимает заявки на инвестиции и платежи."))
+                        Body(t("The app does not accept investment orders or payments.",
+                            "Приложение не принимает заявки на инвестиции и платежи."))
                         Body(t("Buying the app supports the studio. It gives you access to the project catalog and journal, without any ownership in Flexion Labs Inc.",
                             "Покупая приложение, вы поддерживаете студию и получаете доступ к каталогу и дневнику. Покупка приложения не даёт доли в Flexion Labs Inc."))
                     }
